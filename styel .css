@@ -1,0 +1,32 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+#div{
+    border: none;
+    margin-top: 100px;
+    box-shadow: red;
+    text-align: center;
+    height: 300px;
+    padding: 50px;
+    box-shadow: 1px 1px 3px 1px darkred;
+    position: relative;
+}
+#yes{
+    border: none;
+    border-radius: 14px;
+    padding: 10px;
+    margin: 10px;
+    color: white;
+    background-color:  darkred;
+}
+#No{
+    border: none;
+    border-radius: 14px;
+    padding: 10px;
+    margin: 10px;
+    color: white;
+    background-color:  darkred;
+    position: absolute;
+}

@@ -1,0 +1,91 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+:root{
+    --main-color: #13347b;
+
+}
+
+.bg-primary{
+    background-color: var(--main-color) !important ;
+}
+
+.body-button:hover{
+    background-color: rgb(243, 243, 243) !important;
+    color: var(--main-color) !important;
+    border: 1px solid var(--main-color);
+
+}
+
+
+.about .about-img img{
+    width: 100%;
+    border: 50px solid;
+    border-color: transparent var(--main-color);
+}
+
+.about .about-content{
+    background-image: linear-gradient(rgba(255,255,255,0.8) , rgba(255,255,255,0.8))  ,       url(../img/about-img-1.png);
+    background-size: cover;
+}
+
+
+.about-h5{
+    position: relative;
+}
+
+
+.about-h5::after{
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 2px;
+    background-color: var(--main-color);
+    top: 12px;
+   margin-left: 15px;
+}
+
+
+.header-title{
+    text-align: center;
+}
+
+.header-title .header-h4{
+    position: relative;
+    color: var(--main-color);
+}
+
+
+.header-title .header-h4::after{
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 2px;
+    background-color: var(--main-color);
+    top: 15px;
+    margin-left: 15px;
+
+}
+
+.header-title .header-h4::before{
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 2px;
+    background-color: var(--main-color);
+    top: 15px;
+    margin-left: -65px;
+
+}
+
+i{
+    font-size: 20px;
+}
+.destenation-img .img img{
+    border-radius: 5px;
+    width: 100%;
+}
+
